@@ -114,7 +114,7 @@ export function Portfolio() {
       description:
         "Marketing site and lead management portal for a Georgia medical courier, turning website inquiries into a pipeline the team can track from first contact to close.",
       image: ironveinImg,
-      tags: ["React", "Node.js", "PostgreSQL", "Admin Portal"],
+      tags: ["Logistics Support", "HIPAA Compliant Design"],
       category: "Healthcare Logistics",
       metrics: ["Lead Pipeline", "Service Management", "Passwordless Login"],
       link: "https://ironveinmc.com",
@@ -124,7 +124,12 @@ export function Portfolio() {
       description:
         "Event website for a three-day Atlanta conference for Black women photographers, bringing tickets, speakers, sponsors, and community signups together in one place.",
       image: blkGirlsShootImg,
-      tags: ["Eventbrite", "Klaviyo", "Cloudflare Workers", "Events"],
+      tags: [
+        "Community Platform",
+        "Event Management",
+        "Tech Support",
+        "IT Services",
+      ],
       category: "Conference & Community",
       metrics: ["Ticket Checkout", "Speaker Roster", "Email List Signup"],
       link: "https://blkgirlsshoot.net",
