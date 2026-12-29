@@ -114,7 +114,7 @@ export function Portfolio() {
       description:
         "Marketing site and lead management portal for a Georgia medical courier, turning website inquiries into a pipeline the team can track from first contact to close.",
       image: ironveinImg,
-      tags: ["Logistics Support", "HIPAA Compliant Design"],
+      tags: ["Logistics Support", "Secure Data Management"],
       category: "Healthcare Logistics",
       metrics: ["Lead Pipeline", "Service Management", "Passwordless Login"],
       link: "https://ironveinmc.com",
