@@ -15,6 +15,9 @@ import holmImg from "../assets/holm.png";
 import renderAtlImg from "../assets/RenderATL_Logo.jpg";
 import hbcuMadeImg from "../assets/hbcumade.png";
 import backroomImg from "../assets/backroom-logo.svg";
+import creativeVisionImg from "../assets/creative-vision-consultancy.png";
+import ironveinImg from "../assets/ironvein-medical-courier.png";
+import blkGirlsShootImg from "../assets/blk-girls-shoot.webp";
 
 type Project = {
   title: string;
@@ -32,6 +35,8 @@ const tileBackgrounds: Record<string, string> = {
   DrunkenBee: "rgb(37, 35, 38)",
   BackRoom: "#000000",
   "Render Atlanta": "#ffffff",
+  "Creative Vision Consultancy": "#faf7f2",
+  "Blk Girls Shoot": "#fbf6f2",
 };
 
 function ProjectTile({
@@ -93,6 +98,36 @@ export function Portfolio() {
         "Porsche Studio Partnership",
       ],
       link: "https://www.bkrm.io",
+    },
+    {
+      title: "Creative Vision Consultancy",
+      description:
+        "Editorial website for an Atlanta wedding and event planning company, with a custom admin for managing services, galleries, testimonials, and page content without a developer.",
+      image: creativeVisionImg,
+      tags: ["React", "Node.js", "Custom CMS", "Web Design"],
+      category: "Wedding & Event Planning",
+      metrics: ["Owner-Managed Content", "Portfolio Galleries", "Online Inquiries"],
+      link: "https://www.cvconsultancy.co",
+    },
+    {
+      title: "Ironvein Medical Courier",
+      description:
+        "Marketing site and lead management portal for a Georgia medical courier, turning website inquiries into a pipeline the team can track from first contact to close.",
+      image: ironveinImg,
+      tags: ["React", "Node.js", "PostgreSQL", "Admin Portal"],
+      category: "Healthcare Logistics",
+      metrics: ["Lead Pipeline", "Service Management", "Passwordless Login"],
+      link: "https://ironveinmc.com",
+    },
+    {
+      title: "Blk Girls Shoot",
+      description:
+        "Event website for a three-day Atlanta conference for Black women photographers, bringing tickets, speakers, sponsors, and community signups together in one place.",
+      image: blkGirlsShootImg,
+      tags: ["Eventbrite", "Klaviyo", "Cloudflare Workers", "Events"],
+      category: "Conference & Community",
+      metrics: ["Ticket Checkout", "Speaker Roster", "Email List Signup"],
+      link: "https://blkgirlsshoot.net",
     },
     {
       title: "Holm",
